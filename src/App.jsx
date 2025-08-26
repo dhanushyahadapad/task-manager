@@ -20,12 +20,12 @@ function App(){
     <input type = "text" onChange = {(e) => setInput(e.target.value)}/>
     <button onClick = {addTask}>Add</button>
     <ul>
-      {tasks.map(task =>{
-        <li key ={tasks.id}>
+      {tasks.map(task =>(
+        <li key ={task.id}>
           <span>{task.text}</span>
           <button onClick ={() => {deleteTask(task.id)}}>Delete</button>
         </li>
-      })}
+      ))}
     </ul>
     </>
   )
